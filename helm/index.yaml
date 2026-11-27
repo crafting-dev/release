@@ -2,10 +2,10 @@ apiVersion: v1
 entries:
   cdb:
   - apiVersion: v2
-    created: "2026-11-13T22:30:06.754334667Z"
-    digest: 22169e51b288a019952e93c3eee24793ccb03e6859a9899c3814b9a3d7763cfc
+    created: "2026-11-27T23:24:24.981445168Z"
+    digest: f45ecda75bb57b7d4e562d17aa0abe0d456a96ec096c7d18321b98d0192d144c
     name: cdb
     urls:
     - https://crafting-dev.github.io/release/helm/cdb-2.5.0.tgz
     version: 2.5.0
-generated: "2026-11-13T22:30:06.752835188Z"
+generated: "2026-11-27T23:24:24.980587116Z"
